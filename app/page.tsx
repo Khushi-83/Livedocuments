@@ -28,75 +28,77 @@ export default function LandingPage() {
       </header>
 
       {/* Hero */}
-      <section style={{ paddingTop: 160, paddingBottom: 100, textAlign: 'center', position: 'relative' }}>
+      <section style={{ paddingTop: 180, paddingBottom: 100, textAlign: 'center', position: 'relative' }}>
         {/* Background glows */}
-        <div style={{ position: 'absolute', top: '10%', left: '50%', transform: 'translateX(-50%)', width: 700, height: 400, background: 'radial-gradient(ellipse, rgba(99,102,241,0.15) 0%, transparent 70%)', pointerEvents: 'none' }} />
+        <div style={{ position: 'absolute', top: '5%', left: '50%', transform: 'translateX(-50%)', width: 800, height: 500, background: 'radial-gradient(ellipse, rgba(99,102,241,0.12) 0%, transparent 70%)', pointerEvents: 'none' }} />
 
-        <div style={{ maxWidth: 800, margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
-          <div className="badge badge-accent animate-fade-in" style={{ marginBottom: 24, display: 'inline-flex' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
+          <div className="badge badge-accent animate-fade-in" style={{ marginBottom: 32, padding: '6px 14px', letterSpacing: '0.02em' }}>
             🚀 Real-time collaboration + HD video
           </div>
 
-          <h1 style={{ fontSize: 'clamp(40px, 6vw, 72px)', fontWeight: 900, lineHeight: 1.1, marginBottom: 24, color: 'var(--text-primary)' }}>
+          <h1 style={{ fontSize: 'clamp(44px, 7vw, 84px)', fontWeight: 900, lineHeight: 1.05, marginBottom: 28, letterSpacing: '-0.04em', color: 'var(--text-primary)' }}>
             Documents that work{' '}
             <span className="gradient-text">as fast as you think.</span>
           </h1>
 
-          <p style={{ fontSize: 20, color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: 48, maxWidth: 600, margin: '0 auto 48px' }}>
+          <p style={{ fontSize: 20, color: 'var(--text-secondary)', lineHeight: 1.6, marginBottom: 56, maxWidth: 640, margin: '0 auto 56px' }}>
             LiveDocs combines real-time collaborative editing with built-in HD video conferencing — so your team can write, review, and discuss without switching apps.
           </p>
 
-          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/sign-in" className="btn-primary" style={{ padding: '14px 28px', fontSize: 16, borderRadius: 12 }}>
-              Start for free <ArrowRight size={16} />
+          <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link href="/sign-in" className="btn-primary" style={{ padding: '16px 32px', fontSize: 16 }}>
+              Start for free <ArrowRight size={18} />
             </Link>
-            <Link href="/sign-in" className="btn-secondary" style={{ padding: '14px 28px', fontSize: 16, borderRadius: 12 }}>
-              <Video size={16} /> Watch demo
+            <Link href="/sign-in" className="btn-secondary" style={{ padding: '16px 32px', fontSize: 16 }}>
+              <Video size={18} /> Watch demo
             </Link>
           </div>
 
-          <p style={{ marginTop: 20, color: 'var(--text-muted)', fontSize: 14 }}>
-            No credit card required · Free plan available
-          </p>
+          <div style={{ marginTop: 32, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, opacity: 0.6 }}>
+            <div style={{ fontSize: 13, color: 'var(--text-muted)' }}>Trusted by fast-moving teams</div>
+          </div>
         </div>
       </section>
 
       {/* Features grid */}
-      <section style={{ padding: '80px 24px', maxWidth: 1200, margin: '0 auto' }}>
-        <div style={{ textAlign: 'center', marginBottom: 60 }}>
-          <h2 style={{ fontSize: 40, fontWeight: 800, color: 'var(--text-primary)', marginBottom: 12 }}>
+      <section style={{ padding: '100px 24px', maxWidth: 1200, margin: '0 auto' }}>
+        <div style={{ textAlign: 'center', marginBottom: 64 }}>
+          <h2 style={{ fontSize: 'clamp(32px, 5vw, 48px)', fontWeight: 800, color: 'var(--text-primary)', marginBottom: 16, letterSpacing: '-0.02em' }}>
             Everything your team needs
           </h2>
-          <p style={{ color: 'var(--text-secondary)', fontSize: 18 }}>Built for modern teams that move fast.</p>
+          <p style={{ color: 'var(--text-secondary)', fontSize: 18, maxWidth: 600, margin: '0 auto' }}>Built for modern teams that move fast and demand the best-in-class tools.</p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 24 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: 32 }}>
           {[
-            { icon: <FileText size={24} />, title: '✏️ Real-time editing', desc: 'Multiple users editing simultaneously with live cursor positions, presence indicators, and instant sync.' },
-            { icon: <Video size={24} />, title: '📹 HD video conferencing', desc: 'Crystal-clear WebRTC video and audio with screen sharing — all inside the document view.' },
-            { icon: <Zap size={24} />, title: '⚡ Auto-save & history', desc: 'Every keystroke is saved. Roll back to any version with a single click.' },
-            { icon: <Shield size={24} />, title: '🔒 End-to-end encryption', desc: 'Your documents and video calls are encrypted. Secure by default.' },
-            { icon: <Users size={24} />, title: '👥 Granular permissions', desc: 'Share with viewer or editor access. Control exactly who can see and edit.' },
-            { icon: <Globe size={24} />, title: '🌍 Works everywhere', desc: 'Fully responsive on desktop, tablet, and mobile. Access your docs from anywhere.' },
+            { icon: <FileText size={24} />, title: 'Real-time editing', desc: 'Multiple users editing simultaneously with live cursor positions, presence indicators, and instant sync.' },
+            { icon: <Video size={24} />, title: 'HD video conferencing', desc: 'Crystal-clear WebRTC video and audio with screen sharing — all inside the document view.' },
+            { icon: <Zap size={24} />, title: 'Auto-save & history', desc: 'Every keystroke is saved. Roll back to any version with a single click.' },
+            { icon: <Shield size={24} />, title: 'Secure by default', desc: 'Your documents and video calls are encrypted. We prioritize your privacy and security.' },
+            { icon: <Users size={24} />, title: 'Granular permissions', desc: 'Share with viewer or editor access. Control exactly who can see and edit your documents.' },
+            { icon: <Globe size={24} />, title: 'Works everywhere', desc: 'Fully responsive on desktop, tablet, and mobile. Access your docs from anywhere in the world.' },
           ].map((f, i) => (
-            <div key={i} className="card" style={{ padding: 28 }}>
-              <div style={{ width: 48, height: 48, borderRadius: 14, background: 'rgba(99,102,241,0.15)', border: '1px solid rgba(99,102,241,0.25)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#a5b4fc', marginBottom: 20 }}>
+            <div key={i} className="card" style={{ padding: 32, display: 'flex', flexDirection: 'column', gap: 20 }}>
+              <div style={{ width: 48, height: 48, borderRadius: 12, background: 'rgba(99,102,241,0.08)', border: '1px solid rgba(99,102,241,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#818cf8' }}>
                 {f.icon}
               </div>
-              <h3 style={{ fontSize: 18, fontWeight: 700, color: 'var(--text-primary)', marginBottom: 10 }}>{f.title}</h3>
-              <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7 }}>{f.desc}</p>
+              <div>
+                <h3 style={{ fontSize: 20, fontWeight: 700, color: 'var(--text-primary)', marginBottom: 12 }}>{f.title}</h3>
+                <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.6 }}>{f.desc}</p>
+              </div>
             </div>
           ))}
         </div>
       </section>
 
       {/* Pricing section */}
-      <section style={{ padding: '80px 24px', maxWidth: 1000, margin: '0 auto' }}>
-        <div style={{ textAlign: 'center', marginBottom: 60 }}>
-          <h2 style={{ fontSize: 40, fontWeight: 800, color: 'var(--text-primary)', marginBottom: 12 }}>Simple pricing</h2>
+      <section style={{ padding: '100px 24px', maxWidth: 1000, margin: '0 auto' }}>
+        <div style={{ textAlign: 'center', marginBottom: 64 }}>
+          <h2 style={{ fontSize: 'clamp(32px, 5vw, 48px)', fontWeight: 800, color: 'var(--text-primary)', marginBottom: 16, letterSpacing: '-0.02em' }}>Simple pricing</h2>
           <p style={{ color: 'var(--text-secondary)', fontSize: 18 }}>No surprises. Cancel anytime.</p>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 24 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 32 }}>
           {[
             {
               name: 'Free', price: '$0', period: '/month', highlight: false,
@@ -112,32 +114,34 @@ export default function LandingPage() {
             },
           ].map((plan, i) => (
             <div key={i} style={{
-              background: plan.highlight ? 'linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.1))' : 'var(--bg-card)',
-              border: plan.highlight ? '1px solid rgba(99,102,241,0.5)' : '1px solid var(--border)',
-              borderRadius: 16, padding: 32,
-              boxShadow: plan.highlight ? '0 0 40px rgba(99,102,241,0.2)' : 'none',
+              background: plan.highlight ? 'linear-gradient(180deg, rgba(99,102,241,0.05) 0%, rgba(139,92,246,0.03) 100%)' : 'var(--bg-card)',
+              border: plan.highlight ? '1px solid rgba(99,102,241,0.3)' : '1px solid var(--border)',
+              borderRadius: 20, padding: 40,
+              boxShadow: plan.highlight ? '0 20px 40px -12px rgba(99,102,241,0.15)' : 'none',
               position: 'relative',
+              display: 'flex',
+              flexDirection: 'column',
             }}>
               {plan.highlight && (
-                <div className="badge badge-accent" style={{ position: 'absolute', top: -12, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap' }}>
+                <div className="badge badge-accent" style={{ position: 'absolute', top: -14, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap', padding: '6px 16px', fontWeight: 600 }}>
                   Most Popular
                 </div>
               )}
-              <div style={{ marginBottom: 24 }}>
-                <div style={{ fontSize: 16, fontWeight: 600, color: 'var(--text-secondary)', marginBottom: 8 }}>{plan.name}</div>
-                <div style={{ display: 'flex', alignItems: 'baseline', gap: 4 }}>
-                  <span style={{ fontSize: 40, fontWeight: 800, color: 'var(--text-primary)' }}>{plan.price}</span>
-                  <span style={{ color: 'var(--text-muted)', fontSize: 14 }}>{plan.period}</span>
+              <div style={{ marginBottom: 32 }}>
+                <div style={{ fontSize: 14, fontWeight: 600, color: plan.highlight ? 'var(--accent)' : 'var(--text-secondary)', marginBottom: 12, textTransform: 'uppercase', letterSpacing: '0.05em' }}>{plan.name}</div>
+                <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
+                  <span style={{ fontSize: 44, fontWeight: 800, color: 'var(--text-primary)', letterSpacing: '-0.02em' }}>{plan.price}</span>
+                  <span style={{ color: 'var(--text-muted)', fontSize: 16 }}>{plan.period}</span>
                 </div>
               </div>
-              <ul style={{ listStyle: 'none', marginBottom: 28 }}>
+              <ul style={{ listStyle: 'none', marginBottom: 40, flex: 1 }}>
                 {plan.features.map((feat, j) => (
-                  <li key={j} style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12, color: 'var(--text-secondary)', fontSize: 14 }}>
-                    <Check size={16} color="#22c55e" style={{ flexShrink: 0 }} /> {feat}
+                  <li key={j} style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16, color: 'var(--text-secondary)', fontSize: 15 }}>
+                    <Check size={18} color="var(--success)" style={{ flexShrink: 0 }} /> {feat}
                   </li>
                 ))}
               </ul>
-              <Link href="/sign-in" className={plan.highlight ? 'btn-primary' : 'btn-secondary'} style={{ width: '100%', justifyContent: 'center', display: 'flex', borderRadius: 10 }}>
+              <Link href="/sign-in" className={plan.highlight ? 'btn-primary' : 'btn-secondary'} style={{ width: '100%', padding: '14px', fontSize: 16 }}>
                 Get started
               </Link>
             </div>
@@ -146,16 +150,17 @@ export default function LandingPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: '80px 24px', textAlign: 'center' }}>
-        <div style={{ maxWidth: 600, margin: '0 auto', padding: 60, background: 'linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.08))', border: '1px solid rgba(99,102,241,0.3)', borderRadius: 24 }}>
-          <h2 style={{ fontSize: 36, fontWeight: 800, color: 'var(--text-primary)', marginBottom: 16 }}>
+      <section style={{ padding: '100px 24px', textAlign: 'center' }}>
+        <div style={{ maxWidth: 800, margin: '0 auto', padding: '80px 40px', background: 'linear-gradient(135deg, rgba(99,102,241,0.05) 0%, rgba(139,92,246,0.03) 100%)', border: '1px solid rgba(99,102,241,0.2)', borderRadius: 32, position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '1px', background: 'linear-gradient(90deg, transparent, rgba(99,102,241,0.3), transparent)' }} />
+          <h2 style={{ fontSize: 'clamp(28px, 4vw, 42px)', fontWeight: 800, color: 'var(--text-primary)', marginBottom: 20, letterSpacing: '-0.02em' }}>
             Ready to collaborate?
           </h2>
-          <p style={{ color: 'var(--text-secondary)', fontSize: 18, marginBottom: 32 }}>
-            Join thousands of teams who use LiveDocs to work smarter.
+          <p style={{ color: 'var(--text-secondary)', fontSize: 19, marginBottom: 40, maxWidth: 500, margin: '0 auto 40px', lineHeight: 1.6 }}>
+            Join thousands of teams who use LiveDocs to work faster and stay connected.
           </p>
-          <Link href="/sign-in" className="btn-primary" style={{ padding: '14px 32px', fontSize: 16, borderRadius: 12 }}>
-            Get started for free <ArrowRight size={16} />
+          <Link href="/sign-in" className="btn-primary" style={{ padding: '16px 40px', fontSize: 16 }}>
+            Get started for free <ArrowRight size={18} />
           </Link>
         </div>
       </section>

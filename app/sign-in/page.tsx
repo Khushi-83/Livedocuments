@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { createClient } from '@/lib/supabase'
-import { FileText, Video, Zap, Shield, ArrowRight, Loader2 } from 'lucide-react'
+import { FileText, Video, Zap, Shield, Loader2 } from 'lucide-react'
 
 export default function SignInPage() {
     const [loading, setLoading] = useState(false)
@@ -34,45 +34,45 @@ export default function SignInPage() {
                 {/* Background decoration */}
                 <div style={{
                     position: 'absolute',
-                    top: '20%',
+                    top: '15%',
                     left: '10%',
-                    width: '400px',
-                    height: '400px',
-                    background: 'radial-gradient(circle, rgba(99,102,241,0.12) 0%, transparent 70%)',
+                    width: '500px',
+                    height: '500px',
+                    background: 'radial-gradient(circle, rgba(99,102,241,0.08) 0%, transparent 70%)',
                     pointerEvents: 'none',
                 }} />
                 <div style={{
                     position: 'absolute',
-                    bottom: '10%',
+                    bottom: '5%',
                     right: '5%',
-                    width: '300px',
-                    height: '300px',
-                    background: 'radial-gradient(circle, rgba(139,92,246,0.1) 0%, transparent 70%)',
+                    width: '400px',
+                    height: '400px',
+                    background: 'radial-gradient(circle, rgba(139,92,246,0.06) 0%, transparent 70%)',
                     pointerEvents: 'none',
                 }} />
 
-                <div style={{ width: '100%', maxWidth: 440, position: 'relative', zIndex: 1 }}>
+                <div style={{ width: '100%', maxWidth: 400, position: 'relative', zIndex: 1 }}>
                     {/* Logo */}
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 48 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 56 }}>
                         <div style={{
                             width: 44,
                             height: 44,
                             borderRadius: 12,
-                            background: 'linear-gradient(135deg, #6366f1, #8b5cf6)',
+                            background: 'var(--accent)',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            boxShadow: '0 0 20px rgba(99,102,241,0.4)',
+                            boxShadow: '0 8px 16px rgba(99,102,241,0.2)',
                         }}>
                             <FileText size={22} color="white" />
                         </div>
-                        <span style={{ fontSize: 22, fontWeight: 800, color: 'var(--text-primary)' }}>LiveDocs</span>
+                        <span style={{ fontSize: 24, fontWeight: 800, color: 'var(--text-primary)', letterSpacing: '-0.02em' }}>LiveDocs</span>
                     </div>
 
-                    <h1 style={{ fontSize: 32, fontWeight: 800, color: 'var(--text-primary)', marginBottom: 12 }}>
+                    <h1 style={{ fontSize: 36, fontWeight: 800, color: 'var(--text-primary)', marginBottom: 12, letterSpacing: '-0.02em' }}>
                         Welcome back
                     </h1>
-                    <p style={{ color: 'var(--text-secondary)', fontSize: 16, marginBottom: 40 }}>
+                    <p style={{ color: 'var(--text-secondary)', fontSize: 16, marginBottom: 48 }}>
                         Sign in to continue collaborating in real time.
                     </p>
 
@@ -80,32 +80,22 @@ export default function SignInPage() {
                     <button
                         onClick={handleGoogleSignIn}
                         disabled={loading}
+                        className="btn-secondary"
                         style={{
                             width: '100%',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
                             gap: 12,
-                            padding: '14px 24px',
-                            borderRadius: 12,
+                            padding: '16px 24px',
                             background: loading ? 'var(--bg-card)' : 'white',
-                            color: '#1a1a2e',
+                            color: '#000',
                             fontWeight: 600,
                             fontSize: 16,
+                            borderRadius: 12,
                             border: 'none',
-                            cursor: loading ? 'not-allowed' : 'pointer',
-                            transition: 'all 0.2s ease',
-                            boxShadow: loading ? 'none' : '0 4px 20px rgba(255,255,255,0.15)',
-                        }}
-                        onMouseOver={(e) => {
-                            if (!loading) (e.target as HTMLButtonElement).style.transform = 'translateY(-1px)'
-                        }}
-                        onMouseOut={(e) => {
-                            (e.target as HTMLButtonElement).style.transform = 'translateY(0)'
+                            boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
                         }}
                     >
                         {loading ? (
-                            <Loader2 size={20} style={{ animation: 'spin 1s linear infinite', color: 'var(--text-secondary)' }} />
+                            <Loader2 size={20} className="animate-spin" style={{ color: 'var(--text-muted)' }} />
                         ) : (
                             <svg width="20" height="20" viewBox="0 0 24 24">
                                 <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4" />
@@ -155,32 +145,33 @@ export default function SignInPage() {
                 ].map((feature, i) => (
                     <div key={i} style={{
                         display: 'flex',
-                        gap: 16,
-                        marginBottom: 24,
-                        padding: '16px',
-                        borderRadius: 12,
+                        gap: 20,
+                        marginBottom: 20,
+                        padding: '20px',
+                        borderRadius: 16,
                         background: 'var(--bg-card)',
                         border: '1px solid var(--border)',
+                        transition: 'transform 0.2s ease',
                     }}>
                         <div style={{
-                            width: 38,
-                            height: 38,
+                            width: 40,
+                            height: 40,
                             borderRadius: 10,
-                            background: 'rgba(99,102,241,0.15)',
-                            border: '1px solid rgba(99,102,241,0.3)',
+                            background: 'rgba(99,102,241,0.08)',
+                            border: '1px solid rgba(99,102,241,0.15)',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            color: '#a5b4fc',
+                            color: '#818cf8',
                             flexShrink: 0,
                         }}>
                             {feature.icon}
                         </div>
                         <div>
-                            <div style={{ fontWeight: 600, fontSize: 14, color: 'var(--text-primary)', marginBottom: 2 }}>
+                            <div style={{ fontWeight: 600, fontSize: 15, color: 'var(--text-primary)', marginBottom: 4 }}>
                                 {feature.label}
                             </div>
-                            <div style={{ fontSize: 13, color: 'var(--text-secondary)' }}>{feature.desc}</div>
+                            <div style={{ fontSize: 14, color: 'var(--text-secondary)', lineHeight: 1.5 }}>{feature.desc}</div>
                         </div>
                     </div>
                 ))}
